@@ -1,0 +1,16 @@
+{
+    "90": {
+        "employee_name": "sufi",
+        "department": "dev",
+        "employee_id": "90",
+        "salary": 1000.0,
+        "attendance_status": "Not recorded"
+    },
+    "98": {
+        "employee_name": "abdul",
+        "department": "it",
+        "employee_id": "98",
+        "salary": 0,
+        "attendance_status": "Not recorded"
+    }
+}
